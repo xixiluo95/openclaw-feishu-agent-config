@@ -1,0 +1,19 @@
+{
+  "agents": [
+    {
+      "name": "backend-engineer",
+      "appId": "cli_xxxxxxxxxxxx",
+      "appSecret": "your_app_secret_here"
+    },
+    {
+      "name": "frontend-developer",
+      "appId": "cli_yyyyyyyyyyyy",
+      "appSecret": "your_app_secret_here"
+    },
+    {
+      "name": "product-manager",
+      "appId": "cli_zzzzzzzzzzzz",
+      "appSecret": "your_app_secret_here"
+    }
+  ]
+}
