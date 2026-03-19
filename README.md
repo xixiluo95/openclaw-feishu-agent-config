@@ -85,18 +85,24 @@ After configuration, the relevant part of `~/.openclaw/openclaw.json`:
   "channels": {
     "feishu": {
       "defaultAccount": "main",
+      "connectionMode": "websocket",
       "accounts": {
         "main": {
           "appId": "cli_xxxxxxxxxxxx",
           "appSecret": "xxx",
           "domain": "feishu",
           "enabled": true,
+          "dmPolicy": "open",
+          "allowFrom": ["*"],
           "agent": "main"
         },
         "backend-engineer": {
           "appId": "cli_yyyyyyyyyyyy",
           "appSecret": "xxx",
+          "domain": "feishu",
           "enabled": true,
+          "dmPolicy": "open",
+          "allowFrom": ["*"],
           "agent": "backend-engineer"
         }
       }
